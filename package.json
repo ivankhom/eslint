@@ -1,0 +1,22 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "Browser based game",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "test": ""
+  },
+  "keywords": [
+    "game"
+  ],
+  "author": "Developer",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  }
+}
